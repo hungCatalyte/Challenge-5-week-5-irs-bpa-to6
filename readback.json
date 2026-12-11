@@ -1,0 +1,25 @@
+{
+  "model": "course.learner_67.case_selection_model",
+  "model_description": "Gives each examination case a score: a relative risk indicator for training that helps the Lakeview examination group order cases for review, never a finding about a taxpayer.",
+  "aliases": {
+    "champion": "1"
+  },
+  "versions": [
+    {
+      "version": "1",
+      "run_id": "6a54aaf8d7914b05b77f6b41158a36cd",
+      "description": "Trained on the course's training table, course.returns.model_train, using week 4's features (the twelve return fields)."
+    },
+    {
+      "version": "2",
+      "run_id": "4ce9f3c932dc413f9665c0c305aa19be",
+      "description": ""
+    },
+    {
+      "version": "3",
+      "run_id": "a095673c1aad4a469cc21bff78b69da1",
+      "description": "Rolled back to version 1: the case review team's message shows this candidate, trained without the other income field (other_income_amt), missed 6 of the 15 reviewed cases where the tax was wrong (CS-2026-0412, CS-2026-0419, CS-2026-0423, CS-2026-0431, CS-2026-0436, CS-2026-0440), each with other income above $15,000; version 1 selected 14 of the 15."
+    }
+  ],
+  "read_at": "2026-12-11T16:27:56+00:00"
+}
